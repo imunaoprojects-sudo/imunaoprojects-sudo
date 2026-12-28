@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ivan Munaò
 
-<!--
-**imunaoprojects-sudo/imunaoprojects-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Auto-ID & Enterprise Mobility Engineer based in Turin, Italy.
 
-Here are some ideas to get you started:
+I work on RFID, barcode identification, Android terminals, Android Enterprise, ERP/WMS integration and AI automation for logistics and manufacturing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Service areas: Piedmont, Liguria and Valle d'Aosta.
+
+## Website and guides
+
+- Website: https://www.ivanmunao.com
+- [Automatic identification](https://www.ivanmunao.com/identificazione-automatica)
+- [Industrial RFID](https://www.ivanmunao.com/rfid-industriale)
+
+## Technical profiles
+
+- Contra: https://contra.com/ivan_munao_z71mgpu7
+- Fiverr: https://www.fiverr.com/ivan_munao
