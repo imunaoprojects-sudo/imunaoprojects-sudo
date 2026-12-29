@@ -16,3 +16,9 @@ Service areas: Piedmont, Liguria and Valle d'Aosta.
 
 - Contra: https://contra.com/ivan_munao_z71mgpu7
 - Fiverr: https://www.fiverr.com/ivan_munao
+
+## Demo projects
+
+- [DataWedge Android sample](https://github.com/imunaoprojects-sudo/datawedge-android-sample) — Zebra DataWedge profile creation and barcode scan intents in Kotlin.
+- [RFID inventory simulator](https://github.com/imunaoprojects-sudo/rfid-inventory-simulator) — UHF RFID inventory simulation with RSSI read probability and reconciliation in Python.
+- [Android Enterprise provisioning checklist](https://github.com/imunaoprojects-sudo/android-enterprise-provisioning-checklist) — Provisioning checklists, QR payload samples and a validator.
